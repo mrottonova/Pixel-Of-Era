@@ -21,7 +21,14 @@ const PUBLIC_WS_URL = (process.env.PUBLIC_WS_URL || '').trim();            // ö
 const ALLOWED_ORIGINS = (process.env.ALLOWED_ORIGINS || '').split(',').map(s => s.trim()).filter(Boolean); // boş = hepsi
 const MAX_CONN_PER_IP = parseInt(process.env.MAX_CONN_PER_IP, 10) || 20;
 const TRUST_PROXY = process.env.TRUST_PROXY !== '0';
-const STATIC_FILES = { '/': 'index.html', '/index.html': 'index.html', '/game.html': 'game.html', '/map.png': 'map.png' };
+const STATIC_FILES = {
+    '/': 'index.html',
+    '/index.html': 'index.html',
+    '/game.html': 'game.html',
+    '/map.png': 'map.png',
+    '/robots.txt': 'robots.txt',
+    '/sitemap.xml': 'sitemap.xml'
+};
 const MIME = { '.html': 'text/html; charset=utf-8', '.png': 'image/png' };
 
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
