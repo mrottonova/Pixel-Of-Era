@@ -29,7 +29,12 @@ const STATIC_FILES = {
     '/robots.txt': 'robots.txt',
     '/sitemap.xml': 'sitemap.xml'
 };
-const MIME = { '.html': 'text/html; charset=utf-8', '.png': 'image/png' };
+const MIME = {
+    '.html': 'text/html; charset=utf-8',
+    '.png': 'image/png',
+    '.txt': 'text/plain; charset=utf-8',
+    '.xml': 'application/xml; charset=utf-8'
+};
 
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 
